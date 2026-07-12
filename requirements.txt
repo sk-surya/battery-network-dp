@@ -7,5 +7,5 @@ numpy==2.4.2
 opendssdirect-py==0.9.4
 pandas==3.0.1
 pypsa==1.1.2
-pytest==9.0.2
+pytest==9.0.3
 requests==2.32.5
